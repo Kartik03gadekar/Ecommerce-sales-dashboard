@@ -1,0 +1,16 @@
+category,sub_category,orders,revenue,profit,avg_margin
+Electronics,Camera,178,10573661.03,4554082.84,42.44
+Electronics,Laptop,151,10072916.32,4232808.75,41.96
+Electronics,Speaker,138,9259094.29,4042658.66,44.22
+Electronics,Charger,152,8956084.35,3761313.7,42.88
+Electronics,Tablet,130,8752746.38,3681187.38,41.81
+Electronics,Smartphone,143,8689589.29,3771291.23,42.81
+Electronics,Earbuds,138,8496159.88,3575656.68,42.45
+Electronics,Smart Watch,127,8320267.98,3513070.63,42.59
+Home & Kitchen,Mixer Grinder,115,2427808.06,984645.53,41.55
+Home & Kitchen,Toaster,117,2295589.98,974040.53,42.72
+Home & Kitchen,Water Purifier,108,2134602.9,877523.09,41.64
+Home & Kitchen,Air Fryer,114,2112200.37,934973.38,43.9
+Home & Kitchen,Fan,118,1961551.63,830628.13,42.04
+Home & Kitchen,Iron,100,1921793.03,843664.09,43.06
+Home & Kitchen,Pressure Cooker,101,1863790.48,803989.23,43.57
